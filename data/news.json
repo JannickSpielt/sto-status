@@ -1,6 +1,38 @@
 {
- "updatedAt": "2026-11-30T09:33:48.917Z",
+ "updatedAt": "2026-11-30T22:52:34.755Z",
  "items": [
+  {
+   "id": "11584289",
+   "title": "Bonuses to Endeavors and Admiralty!",
+   "summary": "Captains on Xbox and Playstation can earn bonuses to Admiralty and PC Captains can get bonuses to Endeavors this week!",
+   "image": "https://pwimages-a.akamaihd.net/arc/42/d2/42d2e5d0d95479bbbf36b9293a6f5ab91788776558.jpg",
+   "platforms": [
+    "PC",
+    "Konsole"
+   ],
+   "patch": false,
+   "url": "https://www.playstartrekonline.com/en/news/article/11584289",
+   "urlDe": "",
+   "de": null,
+   "firstSeen": "2026-11-30T22:52:34.755Z"
+  },
+  {
+   "id": "11584232",
+   "title": "Mudd Has a Gamma Front!",
+   "summary": "The ships of the Hur'q, Cardassians, and Jem'Hadar could be yours in the newest Mudd Bundle on Xbox and Playstation!",
+   "image": "https://pwimages-a.akamaihd.net/arc/2b/1c/2b1c913213988e2ca911f329045082821795615919.png",
+   "platforms": [
+    "Konsole"
+   ],
+   "patch": false,
+   "url": "https://www.playstartrekonline.com/en/news/article/11584232",
+   "urlDe": "https://www.playstartrekonline.com/de/news/article/11584229",
+   "de": {
+    "title": "Mudds Gamma-Front Wahlpaket",
+    "summary": ""
+   },
+   "firstSeen": "2026-11-30T22:52:34.755Z"
+  },
   {
    "id": "11584175",
    "title": "New Items in Mudd's Market!",
@@ -656,41 +688,6 @@
    "urlDe": "https://www.playstartrekonline.com/de/news/article/11583533",
    "de": {
     "title": "Bonus-Ereignis für die Admiralität",
-    "summary": ""
-   },
-   "firstSeen": null
-  },
-  {
-   "id": "11583512",
-   "title": "PC Icon Flash Sale, Console Infinity Flash Sale!",
-   "summary": "Get brand new bundles of the Starship Icons pack on PC, and save 30% on R&D and Duty Officer Packs on Console!",
-   "image": "https://pwimages-a.akamaihd.net/arc/08/93/08936c794c41c4b9220f6c333464d4321792191381.png",
-   "platforms": [
-    "PC",
-    "Konsole"
-   ],
-   "patch": false,
-   "url": "https://www.playstartrekonline.com/en/news/article/11583512",
-   "urlDe": "https://www.playstartrekonline.com/de/news/article/11583509",
-   "de": {
-    "title": "30% Rabatt auf F&E und DOFF-Pakete",
-    "summary": ""
-   },
-   "firstSeen": null
-  },
-  {
-   "id": "11583488",
-   "title": "What Do You Have to Fear?",
-   "summary": "The Fall of the Old Ones returns, and a certain Entertainer who once battle wits with Janeway comes with it!",
-   "image": "https://pwimages-a.akamaihd.net/arc/3b/96/3b96c2241e42e1193d2861709c63b4d01792010683.png",
-   "platforms": [
-    "PC"
-   ],
-   "patch": false,
-   "url": "https://www.playstartrekonline.com/en/news/article/11583488",
-   "urlDe": "https://www.playstartrekonline.com/de/news/article/11583491",
-   "de": {
-    "title": "Wovor habt ihr Angst?",
     "summary": ""
    },
    "firstSeen": null
