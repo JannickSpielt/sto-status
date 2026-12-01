@@ -1,6 +1,23 @@
 {
- "updatedAt": "2026-11-30T22:52:34.755Z",
+ "updatedAt": "2026-12-01T11:20:45.087Z",
  "items": [
+  {
+   "id": "11584292",
+   "title": "Patch Notes for 12/1/26",
+   "summary": "Check out all the exciting changes coming to Star Trek Online on PC in our latest patch notes!",
+   "image": "https://pwimages-a.akamaihd.net/arc/ea/e9/eae927873cb59cb2d6097169173cbb6e1796116617.jpg",
+   "platforms": [
+    "PC"
+   ],
+   "patch": true,
+   "url": "https://www.playstartrekonline.com/en/news/article/11584292",
+   "urlDe": "https://www.playstartrekonline.com/de/news/article/11584295",
+   "de": {
+    "title": "PC Patch Notes 01.12.2026",
+    "summary": ""
+   },
+   "firstSeen": "2026-12-01T11:20:45.087Z"
+  },
   {
    "id": "11584289",
    "title": "Bonuses to Endeavors and Admiralty!",
@@ -671,23 +688,6 @@
    "urlDe": "https://www.playstartrekonline.com/de/news/article/11583551",
    "de": {
     "title": "Aufgaben-Bonuswoche",
-    "summary": ""
-   },
-   "firstSeen": null
-  },
-  {
-   "id": "11583530",
-   "title": "Admiralty Bonus Event!",
-   "summary": "Captains on PC can earn bonuses to their Admiralty Projects for a week!",
-   "image": "https://pwimages-a.akamaihd.net/arc/92/7d/927d38f1a30551034faaba60ddd9ea8f1787574061.jpg",
-   "platforms": [
-    "PC"
-   ],
-   "patch": false,
-   "url": "https://www.playstartrekonline.com/en/news/article/11583530",
-   "urlDe": "https://www.playstartrekonline.com/de/news/article/11583533",
-   "de": {
-    "title": "Bonus-Ereignis für die Admiralität",
     "summary": ""
    },
    "firstSeen": null
