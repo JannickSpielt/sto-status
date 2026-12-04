@@ -1,6 +1,23 @@
 {
- "updatedAt": "2026-12-03T11:33:52.144Z",
+ "updatedAt": "2026-12-04T07:23:00.245Z",
  "items": [
+  {
+   "id": "11584322",
+   "title": "An NX from a Dark Mirror!",
+   "summary": "The first Enterprise wasn't a kind exploration ship in every universe...",
+   "image": "https://pwimages-a.akamaihd.net/arc/61/3c/613c590e61e04f62b2d24f7ae92fa45d1796256753.png",
+   "platforms": [
+    "PC"
+   ],
+   "patch": false,
+   "url": "https://www.playstartrekonline.com/en/news/article/11584322",
+   "urlDe": "https://www.playstartrekonline.com/de/news/article/11584325",
+   "de": {
+    "title": "Der Terranische NX-Spionagezerstörer",
+    "summary": ""
+   },
+   "firstSeen": "2026-12-04T07:23:00.245Z"
+  },
   {
    "id": "11584292",
    "title": "Patch Notes for 12/1/26",
@@ -671,23 +688,6 @@
    "urlDe": "https://www.playstartrekonline.com/de/news/article/11583596",
    "de": {
     "title": "Neue Grafik-Features auf dem PC",
-    "summary": ""
-   },
-   "firstSeen": null
-  },
-  {
-   "id": "11583548",
-   "title": "Endeavor Bonus Week",
-   "summary": "Earn 60% more Endeavour XP this week on Xbox and Playstation!",
-   "image": "https://pwimages-a.akamaihd.net/arc/42/d2/42d2e5d0d95479bbbf36b9293a6f5ab91788776558.jpg",
-   "platforms": [
-    "Konsole"
-   ],
-   "patch": false,
-   "url": "https://www.playstartrekonline.com/en/news/article/11583548",
-   "urlDe": "https://www.playstartrekonline.com/de/news/article/11583551",
-   "de": {
-    "title": "Aufgaben-Bonuswoche",
     "summary": ""
    },
    "firstSeen": null
