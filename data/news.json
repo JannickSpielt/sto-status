@@ -1,6 +1,23 @@
 {
- "updatedAt": "2026-12-06T02:39:54.983Z",
+ "updatedAt": "2026-12-06T10:54:21.869Z",
  "items": [
+  {
+   "id": "11584343",
+   "title": "Flash Icon Sale!",
+   "summary": "Get brand new bundles of the Starship Icons pack on Xbox and Playstation!",
+   "image": "https://pwimages-a.akamaihd.net/arc/5a/42/5a42387885200e961bfcb005a2f413101796375835.jpg",
+   "platforms": [
+    "Konsole"
+   ],
+   "patch": false,
+   "url": "https://www.playstartrekonline.com/en/news/article/11584343",
+   "urlDe": "https://www.playstartrekonline.com/de/news/article/11584340",
+   "de": {
+    "title": "Blitzverkauf: Raumschiff-Ikonen",
+    "summary": ""
+   },
+   "firstSeen": "2026-12-06T10:54:21.869Z"
+  },
   {
    "id": "11584322",
    "title": "An NX from a Dark Mirror!",
@@ -671,23 +688,6 @@
    "urlDe": "https://www.playstartrekonline.com/de/news/article/11583614",
    "de": {
     "title": "Das Bundle „Fantastische Reise“",
-    "summary": ""
-   },
-   "firstSeen": null
-  },
-  {
-   "id": "11583593",
-   "title": "New Graphics Features Coming to PC!",
-   "summary": "We’re trying some new graphics features on PC starting October 22nd. Here’s a preview of what you might see, and how to turn it on!",
-   "image": "https://pwimages-a.akamaihd.net/arc/0f/b3/0fb3296bffb45c9af1d96ac7410e421f1792555985.png",
-   "platforms": [
-    "PC"
-   ],
-   "patch": false,
-   "url": "https://www.playstartrekonline.com/en/news/article/11583593",
-   "urlDe": "https://www.playstartrekonline.com/de/news/article/11583596",
-   "de": {
-    "title": "Neue Grafik-Features auf dem PC",
     "summary": ""
    },
    "firstSeen": null
