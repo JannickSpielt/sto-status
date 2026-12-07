@@ -1,6 +1,40 @@
 {
- "updatedAt": "2026-12-07T09:44:59.439Z",
+ "updatedAt": "2026-12-07T23:21:13.541Z",
  "items": [
+  {
+   "id": "11584355",
+   "title": "Q's Winter Wonderland 2026!",
+   "summary": "Q’s Winter Wonderland returns with exciting new rewards on all platforms!",
+   "image": "https://pwimages-a.akamaihd.net/arc/9a/94/9a94363e7128249f5ba69c334c178b2f1796535469.png",
+   "platforms": [
+    "PC"
+   ],
+   "patch": false,
+   "url": "https://www.playstartrekonline.com/en/news/article/11584355",
+   "urlDe": "https://www.playstartrekonline.com/de/news/article/11584358",
+   "de": {
+    "title": "Qs Winterwunderland",
+    "summary": ""
+   },
+   "firstSeen": "2026-12-07T23:21:13.541Z"
+  },
+  {
+   "id": "11584361",
+   "title": "The Dominion War Starship Bundle!",
+   "summary": "The Dominion War Starship Bundle is coming to Xbox and Playstation this week, with three ships, five visual variants, and three exclusive items! Find out more here.",
+   "image": "https://pwimages-a.akamaihd.net/arc/42/39/4239dddf12c45fdae2f81e1c7de49fd21793922345.png",
+   "platforms": [
+    "Konsole"
+   ],
+   "patch": false,
+   "url": "https://www.playstartrekonline.com/en/news/article/11584361",
+   "urlDe": "https://www.playstartrekonline.com/de/news/article/11584364",
+   "de": {
+    "title": "Das Dominion-Krieg-Bundle",
+    "summary": ""
+   },
+   "firstSeen": "2026-12-07T23:21:13.541Z"
+  },
   {
    "id": "11584343",
    "title": "Flash Icon Sale!",
@@ -652,42 +686,6 @@
    "urlDe": "https://www.playstartrekonline.com/de/news/article/11583620",
    "de": {
     "title": "Schlüssel- und Lobi-Angebot",
-    "summary": ""
-   },
-   "firstSeen": null
-  },
-  {
-   "id": "11583623",
-   "title": "Patch Notes for 10/22/26",
-   "summary": "Check out all the exciting changes coming to Star Trek Online in our latest patch notes!",
-   "image": "https://pwimages-a.akamaihd.net/arc/b4/03/b40376f5eb94b4333905358ad651880a1792670837.jpg",
-   "platforms": [
-    "PC",
-    "Konsole"
-   ],
-   "patch": true,
-   "url": "https://www.playstartrekonline.com/en/news/article/11583623",
-   "urlDe": "https://www.playstartrekonline.com/de/news/article/11583626",
-   "de": {
-    "title": "Patch Notes 22.10.2026",
-    "summary": ""
-   },
-   "firstSeen": null
-  },
-  {
-   "id": "11583611",
-   "title": "The Fantastic Voyage Bundle!",
-   "summary": "The Fantastic Voyage Bundle celebrates some of Voyager's greatest encounters, on all platforms!",
-   "image": "https://pwimages-a.akamaihd.net/arc/92/fa/92fac5999bd903f685b5766abaf2cbc51792630594.png",
-   "platforms": [
-    "PC",
-    "Konsole"
-   ],
-   "patch": false,
-   "url": "https://www.playstartrekonline.com/en/news/article/11583611",
-   "urlDe": "https://www.playstartrekonline.com/de/news/article/11583614",
-   "de": {
-    "title": "Das Bundle „Fantastische Reise“",
     "summary": ""
    },
    "firstSeen": null
