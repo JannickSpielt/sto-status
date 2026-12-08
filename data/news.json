@@ -1,13 +1,50 @@
 {
- "updatedAt": "2026-12-08T08:21:03.489Z",
+ "updatedAt": "2026-12-08T20:38:10.221Z",
  "items": [
+  {
+   "id": "11584382",
+   "title": "Santa Gorn Has Returned!",
+   "summary": "Every two days from now until January 7th, Santa Gorn will have a new giveaway for you on all platforms!",
+   "image": "https://pwimages-a.akamaihd.net/arc/0f/9a/0f9a911997e7eb2dd47dde134414c4421796703545.png",
+   "platforms": [
+    "PC",
+    "Konsole"
+   ],
+   "patch": false,
+   "url": "https://www.playstartrekonline.com/en/news/article/11584382",
+   "urlDe": "https://www.playstartrekonline.com/de/news/article/11584385",
+   "de": {
+    "title": "Santa Gorn ist zurück!",
+    "summary": ""
+   },
+   "firstSeen": "2026-12-08T20:38:10.221Z"
+  },
+  {
+   "id": "11584376",
+   "title": "Command the Tarellian Heavy Cruiser!",
+   "summary": "The Tarellian Heavy Cruiser, first seen in Star Trek: The Next Generation, is the reward for Q's Winter Wonderland 2026!",
+   "image": "https://pwimages-a.akamaihd.net/arc/3d/b5/3db52fada1e6b04d5a3c4cbafeb86eb51796700196.png",
+   "platforms": [
+    "PC",
+    "Konsole"
+   ],
+   "patch": false,
+   "url": "https://www.playstartrekonline.com/en/news/article/11584376",
+   "urlDe": "https://www.playstartrekonline.com/de/news/article/11584379",
+   "de": {
+    "title": "Der Schwere Tarellianische Wundertäter-Kreuzer",
+    "summary": ""
+   },
+   "firstSeen": "2026-12-08T20:38:10.221Z"
+  },
   {
    "id": "11584355",
    "title": "Q's Winter Wonderland 2026!",
    "summary": "Q’s Winter Wonderland returns with exciting new rewards on all platforms!",
    "image": "https://pwimages-a.akamaihd.net/arc/9a/94/9a94363e7128249f5ba69c334c178b2f1796535469.png",
    "platforms": [
-    "PC"
+    "PC",
+    "Konsole"
    ],
    "patch": false,
    "url": "https://www.playstartrekonline.com/en/news/article/11584355",
@@ -651,41 +688,6 @@
    "urlDe": "https://www.playstartrekonline.com/de/news/article/11583632",
    "de": {
     "title": "Neue Schiffe für eure Flottensternenbasis",
-    "summary": ""
-   },
-   "firstSeen": null
-  },
-  {
-   "id": "11583605",
-   "title": "Halloween Giveaways!",
-   "summary": "The same Halloween Giveaways from PC are coming to Xbox and Playstation!",
-   "image": "https://pwimages-a.akamaihd.net/arc/8d/99/8d99b5a1aeb07c269d61c3e9a4057bb41792013377.png",
-   "platforms": [
-    "Konsole"
-   ],
-   "patch": false,
-   "url": "https://www.playstartrekonline.com/en/news/article/11583605",
-   "urlDe": "https://www.playstartrekonline.com/de/news/article/11583608",
-   "de": {
-    "title": "Halloween-Giveaways",
-    "summary": ""
-   },
-   "firstSeen": null
-  },
-  {
-   "id": "11583617",
-   "title": "Key and Lobi Store Sale!",
-   "summary": "Save 15% on Keys and get 20% off in the Lobi Store on all platforms!",
-   "image": "https://pwimages-a.akamaihd.net/arc/6f/7e/6f7efe60a2aa3c016bb17c3a848c14c81782745870.jpg",
-   "platforms": [
-    "PC",
-    "Konsole"
-   ],
-   "patch": false,
-   "url": "https://www.playstartrekonline.com/en/news/article/11583617",
-   "urlDe": "https://www.playstartrekonline.com/de/news/article/11583620",
-   "de": {
-    "title": "Schlüssel- und Lobi-Angebot",
     "summary": ""
    },
    "firstSeen": null
