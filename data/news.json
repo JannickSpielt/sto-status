@@ -1,6 +1,24 @@
 {
- "updatedAt": "2026-12-09T05:02:44.315Z",
+ "updatedAt": "2026-12-09T18:49:54.353Z",
  "items": [
+  {
+   "id": "11584433",
+   "title": "Cardassian-Dominion Bundle!",
+   "summary": "For a limited time, get items from both the Cardassian-Dominion and Dominion Lockboxes with a new Bundle!",
+   "image": "https://pwimages-a.akamaihd.net/arc/f0/2d/f02dcc22fa0428496c0a071df4b9d8391796794365.png",
+   "platforms": [
+    "PC",
+    "Konsole"
+   ],
+   "patch": false,
+   "url": "https://www.playstartrekonline.com/en/news/article/11584433",
+   "urlDe": "https://www.playstartrekonline.com/de/news/article/11584436",
+   "de": {
+    "title": "Das Cardassianer-Dominion-Bundle",
+    "summary": ""
+   },
+   "firstSeen": "2026-12-09T18:49:54.353Z"
+  },
   {
    "id": "11584382",
    "title": "Santa Gorn Has Returned!",
@@ -671,23 +689,6 @@
    "urlDe": "https://www.playstartrekonline.com/de/news/article/11583653",
    "de": {
     "title": "Mudds Gamma-Front Wahlpaket",
-    "summary": ""
-   },
-   "firstSeen": null
-  },
-  {
-   "id": "11583629",
-   "title": "New Ships at Your Fleet Starbase!",
-   "summary": "Two new types of ships are available in your Federation Starbases. Learn more here!",
-   "image": "https://pwimages-a.akamaihd.net/arc/3e/78/3e781bb0a657f8f5faf94f4717bdd5761789519350.png",
-   "platforms": [
-    "Konsole"
-   ],
-   "patch": false,
-   "url": "https://www.playstartrekonline.com/en/news/article/11583629",
-   "urlDe": "https://www.playstartrekonline.com/de/news/article/11583632",
-   "de": {
-    "title": "Neue Schiffe für eure Flottensternenbasis",
     "summary": ""
    },
    "firstSeen": null
