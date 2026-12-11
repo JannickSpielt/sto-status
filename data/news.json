@@ -1,6 +1,42 @@
 {
- "updatedAt": "2026-12-10T07:57:02.275Z",
+ "updatedAt": "2026-12-11T01:13:47.746Z",
  "items": [
+  {
+   "id": "11584484",
+   "title": "Tier 5 Ships in the Lobi Store!",
+   "summary": "Some of the Tier 5 ships that left the Infinity Lock Box are coming to the Lobi Store!",
+   "image": "https://pwimages-a.akamaihd.net/arc/a6/81/a6816975ea6765df81861b08dd87d86f1796856686.jpg",
+   "platforms": [
+    "PC",
+    "Konsole"
+   ],
+   "patch": false,
+   "url": "https://www.playstartrekonline.com/en/news/article/11584484",
+   "urlDe": "https://www.playstartrekonline.com/de/news/article/11584487",
+   "de": {
+    "title": "K5-Schiffe im Lobi-Laden",
+    "summary": ""
+   },
+   "firstSeen": "2026-12-11T01:13:47.746Z"
+  },
+  {
+   "id": "11584493",
+   "title": "Patch Notes for 12/10/26",
+   "summary": "Check out all the exciting changes coming to Star Trek Online in our latest patch notes!",
+   "image": "https://pwimages-a.akamaihd.net/arc/73/02/7302684ebc4ab291d25c24648b483eb61796894779.jpg",
+   "platforms": [
+    "PC",
+    "Konsole"
+   ],
+   "patch": true,
+   "url": "https://www.playstartrekonline.com/en/news/article/11584493",
+   "urlDe": "https://www.playstartrekonline.com/de/news/article/11584496",
+   "de": {
+    "title": "Patch Notes 10.12.2026",
+    "summary": ""
+   },
+   "firstSeen": "2026-12-11T01:13:47.746Z"
+  },
   {
    "id": "11584433",
    "title": "Cardassian-Dominion Bundle!",
@@ -655,40 +691,6 @@
    "urlDe": "https://www.playstartrekonline.com/de/news/article/11583695",
    "de": {
     "title": "Patch Notes 28.10.2026",
-    "summary": ""
-   },
-   "firstSeen": null
-  },
-  {
-   "id": "11583683",
-   "title": "20% Ship Sale",
-   "summary": "For a limited time on Xbox and PlayStation, save 20% on all Zen Store ships!",
-   "image": "https://pwimages-a.akamaihd.net/arc/d9/ef/d9efa681a0a45c1562354c2b6a8c13f41783326268.jpg",
-   "platforms": [
-    "Konsole"
-   ],
-   "patch": false,
-   "url": "https://www.playstartrekonline.com/en/news/article/11583683",
-   "urlDe": "https://www.playstartrekonline.com/de/news/article/11583686",
-   "de": {
-    "title": "20% Rabatt auf Schiffe",
-    "summary": ""
-   },
-   "firstSeen": null
-  },
-  {
-   "id": "11583650",
-   "title": "Mudd Has a Gamma Front!",
-   "summary": "The ships of the Hur'q, Cardassians, and Jem'Hadar could be yours in the newest Mudd Bundle on PC!",
-   "image": "https://pwimages-a.akamaihd.net/arc/51/39/5139c5b24c3191c26db1a05e511aeb351792796688.png",
-   "platforms": [
-    "PC"
-   ],
-   "patch": false,
-   "url": "https://www.playstartrekonline.com/en/news/article/11583650",
-   "urlDe": "https://www.playstartrekonline.com/de/news/article/11583653",
-   "de": {
-    "title": "Mudds Gamma-Front Wahlpaket",
     "summary": ""
    },
    "firstSeen": null
