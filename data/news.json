@@ -1,6 +1,41 @@
 {
- "updatedAt": "2026-12-14T04:36:12.901Z",
+ "updatedAt": "2026-12-14T21:33:36.333Z",
  "items": [
+  {
+   "id": "11584502",
+   "title": "Board the Enterprise-A!",
+   "summary": "The full interior of the Enterprise-A will be available to purchase for your ships on all platforms later this week!",
+   "image": "https://pwimages-a.akamaihd.net/arc/f3/d1/f3d19e8712b513404a2ebaa831974af31797223273.png",
+   "platforms": [
+    "PC",
+    "Konsole"
+   ],
+   "patch": false,
+   "url": "https://www.playstartrekonline.com/en/news/article/11584502",
+   "urlDe": "https://www.playstartrekonline.com/de/news/article/11584505",
+   "de": {
+    "title": "Innenausstattung der Enterprise-A",
+    "summary": ""
+   },
+   "firstSeen": "2026-12-14T21:33:36.333Z"
+  },
+  {
+   "id": "11584508",
+   "title": "The Galaxy Goes to Red Alert!",
+   "summary": "Captains on Xbox and Playstation can go to Red Alert for one week to earn an Ultimate Tech Upgrade!",
+   "image": "https://pwimages-a.akamaihd.net/arc/9e/b6/9eb620530c2cc30313a92a59072579d11789395249.jpg",
+   "platforms": [
+    "Konsole"
+   ],
+   "patch": false,
+   "url": "https://www.playstartrekonline.com/en/news/article/11584508",
+   "urlDe": "https://www.playstartrekonline.com/de/news/article/11584511",
+   "de": {
+    "title": "Roter Alarm in der Galaxie",
+    "summary": ""
+   },
+   "firstSeen": "2026-12-14T21:33:36.333Z"
+  },
   {
    "id": "11584484",
    "title": "Tier 5 Ships in the Lobi Store!",
@@ -655,42 +690,6 @@
    "urlDe": "https://www.playstartrekonline.com/de/news/article/11583725",
    "de": {
     "title": "Eine Hommage an abwesende Freunde",
-    "summary": ""
-   },
-   "firstSeen": null
-  },
-  {
-   "id": "11583713",
-   "title": "Bonus Dilithium Event",
-   "summary": "Captains on all platforms can get bonus Dilithium throughout the game, save 20% on Ships in the Dilithium Store, and grab Vanity Shields for Dilithium!",
-   "image": "https://pwimages-a.akamaihd.net/arc/cf/a6/cfa6bfd720fc4762f4e07d37d77d5b6f1793267835.jpg",
-   "platforms": [
-    "PC",
-    "Konsole"
-   ],
-   "patch": false,
-   "url": "https://www.playstartrekonline.com/en/news/article/11583713",
-   "urlDe": "https://www.playstartrekonline.com/de/news/article/11583716",
-   "de": {
-    "title": "Dilithium-Ereignis",
-    "summary": ""
-   },
-   "firstSeen": null
-  },
-  {
-   "id": "11583692",
-   "title": "Patch Notes for 10/28/26",
-   "summary": "Check out all the exciting changes coming to Star Trek Online in our latest patch notes!",
-   "image": "https://pwimages-a.akamaihd.net/arc/77/09/7709d8fee8be8309e42994630a6cddfe1793178987.jpg",
-   "platforms": [
-    "PC",
-    "Konsole"
-   ],
-   "patch": true,
-   "url": "https://www.playstartrekonline.com/en/news/article/11583692",
-   "urlDe": "https://www.playstartrekonline.com/de/news/article/11583695",
-   "de": {
-    "title": "Patch Notes 28.10.2026",
     "summary": ""
    },
    "firstSeen": null
