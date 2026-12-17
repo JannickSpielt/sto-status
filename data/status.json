@@ -7,39 +7,39 @@
    "name": "Account-Server",
    "core": true,
    "ok": true,
-   "ms": 138
+   "ms": 181
   },
   {
    "id": "game",
    "name": "Spielserver (Controller)",
    "core": true,
    "ok": true,
-   "ms": 147
+   "ms": 151
   },
   {
    "id": "launcher",
    "name": "Launcher",
    "core": false,
    "ok": true,
-   "ms": 363
+   "ms": 332
   },
   {
    "id": "web",
    "name": "Offizielle Website",
    "core": false,
    "ok": true,
-   "ms": 740
+   "ms": 698
   },
   {
    "id": "error",
    "name": "Fehlerdienst",
    "core": false,
    "ok": true,
-   "ms": 272
+   "ms": 174
   }
  ],
- "latencyMs": 143,
- "checkedAt": "2026-12-16T18:15:06.067Z",
+ "latencyMs": 166,
+ "checkedAt": "2026-12-17T00:15:21.439Z",
  "since": "2026-11-06T16:39:23.475Z",
  "history": [
   {
@@ -516,6 +516,10 @@
   },
   {
    "t": "2026-12-16T18:15:06.067Z",
+   "s": "online"
+  },
+  {
+   "t": "2026-12-17T00:15:21.439Z",
    "s": "online"
   }
  ]
