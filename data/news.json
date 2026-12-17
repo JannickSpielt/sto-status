@@ -1,6 +1,59 @@
 {
- "updatedAt": "2026-12-17T12:50:27.626Z",
+ "updatedAt": "2026-12-17T18:06:22.880Z",
  "items": [
+  {
+   "id": "11584667",
+   "title": "10th Anniversary Bundle Returns!",
+   "summary": "The 10th Anniversary Bundle returns for 25% off, and it's available right now!",
+   "image": "https://pwimages-a.akamaihd.net/arc/36/5b/365bf9840d5ba5423226bd9ed2838dfd1797464605.png",
+   "platforms": [
+    "PC",
+    "Konsole"
+   ],
+   "patch": false,
+   "url": "https://www.playstartrekonline.com/en/news/article/11584667",
+   "urlDe": "https://www.playstartrekonline.com/de/news/article/11584670",
+   "de": {
+    "title": "Raumschiff-Bundle zum 10. Jubiläum",
+    "summary": ""
+   },
+   "firstSeen": "2026-12-17T18:06:22.880Z"
+  },
+  {
+   "id": "11584673",
+   "title": "Patch Notes for 12/17/26",
+   "summary": "Check out all the exciting changes coming to Star Trek Online in our latest patch notes!",
+   "image": "https://pwimages-a.akamaihd.net/arc/6e/d7/6ed72a0eece529c4a9e6c455eade1a041797501755.jpg",
+   "platforms": [
+    "PC",
+    "Konsole"
+   ],
+   "patch": true,
+   "url": "https://www.playstartrekonline.com/en/news/article/11584673",
+   "urlDe": "https://www.playstartrekonline.com/de/news/article/11584676",
+   "de": {
+    "title": "PC Patch Notes 17.12.2026",
+    "summary": ""
+   },
+   "firstSeen": "2026-12-17T18:06:22.880Z"
+  },
+  {
+   "id": "11584565",
+   "title": "Double XP Event!",
+   "summary": "Captains on PC can enjoy double the XP this weekend!",
+   "image": "https://pwimages-a.akamaihd.net/arc/9b/4f/9b4f6d4aea9d5b0f79d339c9570971b11797331403.jpg",
+   "platforms": [
+    "PC"
+   ],
+   "patch": false,
+   "url": "https://www.playstartrekonline.com/en/news/article/11584565",
+   "urlDe": "https://www.playstartrekonline.com/de/news/article/11584562",
+   "de": {
+    "title": "Doppel-XP-Ereignis",
+    "summary": ""
+   },
+   "firstSeen": "2026-12-17T18:06:22.880Z"
+  },
   {
    "id": "11584556",
    "title": "Mudd Bundles Return and Sale!",
@@ -639,57 +692,6 @@
    "urlDe": "https://www.playstartrekonline.com/de/news/article/11583779",
    "de": {
     "title": "Bonusmarken-Ereignis",
-    "summary": ""
-   },
-   "firstSeen": null
-  },
-  {
-   "id": "11583776",
-   "title": "The Rediscovered Event!",
-   "summary": "Participate in the Rediscovered Event on Xbox and Playstation and unlock special Anti-Gorn Space Weapons!",
-   "image": "https://pwimages-a.akamaihd.net/arc/f8/7f/f87f6bc53cf54cd2707f3a2d82fb9cac1793702291.png",
-   "platforms": [
-    "Konsole"
-   ],
-   "patch": false,
-   "url": "https://www.playstartrekonline.com/en/news/article/11583776",
-   "urlDe": "https://www.playstartrekonline.com/de/news/article/11583773",
-   "de": {
-    "title": "Das Ereignis „Wiederentdeckt“",
-    "summary": ""
-   },
-   "firstSeen": null
-  },
-  {
-   "id": "11583764",
-   "title": "Rediscovered Giveaways!",
-   "summary": "New giveaways are coming every day in the leadup to Rediscovered launching on Console!",
-   "image": "https://pwimages-a.akamaihd.net/arc/be/b4/beb4d3460a4d77175183dfa523360d7b1793660672.png",
-   "platforms": [
-    "Konsole"
-   ],
-   "patch": false,
-   "url": "https://www.playstartrekonline.com/en/news/article/11583764",
-   "urlDe": "https://www.playstartrekonline.com/de/news/article/11583761",
-   "de": {
-    "title": "Rediscovered-Giveaways",
-    "summary": ""
-   },
-   "firstSeen": null
-  },
-  {
-   "id": "11583770",
-   "title": "Start a New Adventure or Switch Things Up!",
-   "summary": "Captains on Xbox and Playstation can save 25% on everything they need to start their adventure and 20% on the Captain Alteration Token!",
-   "image": "https://pwimages-a.akamaihd.net/arc/eb/b3/ebb3ad083b8fc6e03f5ad704715f85cb1793631243.png",
-   "platforms": [
-    "Konsole"
-   ],
-   "patch": false,
-   "url": "https://www.playstartrekonline.com/en/news/article/11583770",
-   "urlDe": "https://www.playstartrekonline.com/de/news/article/11583767",
-   "de": {
-    "title": "Startet ein neues Abenteuer oder erfindet euch neu!",
     "summary": ""
    },
    "firstSeen": null
